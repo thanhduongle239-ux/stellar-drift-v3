@@ -1,0 +1,32 @@
+/* STELLAR DRIFT — page chrome. The game itself is one canvas; this
+   file only centres it on a black field and keeps its 16:9 frame. */
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #020208;
+  height: 100%;
+  overflow: hidden;
+}
+
+#stage {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  width: 100vw;
+}
+
+#game {
+  width: min(100vw, calc(100vh * 16 / 9));
+  height: min(100vh, calc(100vw * 9 / 16));
+  display: block;
+  background: #04040f;
+  cursor: crosshair;
+  image-rendering: auto;
+}
+
+#fallback {
+  color: #cfe3f5;
+  font: 16px "Segoe UI", system-ui, sans-serif;
+  text-align: center;
+}
